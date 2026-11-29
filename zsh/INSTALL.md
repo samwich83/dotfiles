@@ -1,5 +1,5 @@
 mv ~/.zshrc ~/.zshrc.bkp  
 ln -s $(pwd)/.zshrc ~/.zshrc  
 
-change shell to zsh  
+make zsh default shell
 chsh -s $(which zsh)

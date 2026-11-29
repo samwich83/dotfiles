@@ -5,7 +5,7 @@ alias repos="cd ~/repos"
 alias rebash="source ~/.zshrc"
 
 # environment
-export STARSHIP_CONFIG=~/example/non/default/path/starship.toml
+export STARSHIP_CONFIG=~/.config/starship.toml
 
 # starship integration
 eval "$(starship init zsh)"

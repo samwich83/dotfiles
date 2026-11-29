@@ -1,0 +1,14 @@
+# RELOAD CONFIG
+# shift + ,   <shift and comma>
+
+
+# theme
+# /usr/share/ghostty/themes
+theme = Catppuccin Mocha
+
+# font
+font-family = JetBrains Mono
+
+# other
+
+
