@@ -1,2 +1,2 @@
 mv ~/.zshrc ~/.zshrc.bkp
-ln -s $(pwd)/.zshrc ~/.zshrc
+ln -s $(pwd)/.zshrc ~/.zshrc  
