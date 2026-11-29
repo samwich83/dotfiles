@@ -9,6 +9,9 @@ theme = Catppuccin Mocha
 # font
 font-family = JetBrains Mono
 
+# turn off notifications
+desktop-notifications = false 
+
 # other
 
 
