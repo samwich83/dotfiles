@@ -1,6 +1,9 @@
 # aliases
 alias ll="ls -lAF"
 alias lt="ls -lAFtr"
+alias cp="cp -i"
+alias mv="mv -i"
+alias rm="rm -i"
 alias repos="cd ~/repos"
 alias rebash="source ~/.zshrc"
 alias neofetch="fastfetch"
@@ -17,6 +20,7 @@ alias ssuspend="systemctl suspend"
 
 # environment
 export PAGER=less
+export EDITOR=nvim
 export STARSHIP_CONFIG=~/.config/starship.toml
 
 # starship integration
