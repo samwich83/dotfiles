@@ -5,7 +5,8 @@ set nowrap
 " ?
 " set esckeys
 
-
+" set catppuccin theme
+colorscheme catppuccin_mocha
 
 " bottom ruler, turn off since we have our own
 set noruler
@@ -30,6 +31,10 @@ set expandtab
 
 " show current mode
 set showmode
+
+" turn on line numbering
+set number
+
 
 " set statusline
 set statusline=2
