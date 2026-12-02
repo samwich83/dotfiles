@@ -16,7 +16,7 @@ alias clean='sudo apt autoremove -y && sudo apt autoclean -y'
 alias logout="gnome-session-quit --logout --no-prompt"
 alias shutdown="gnome-session-quit --power-off" ### add --force to skip prompt
 alias ssuspend="systemctl suspend"
-#alias restart=
+alias restart="shutdown -r now" ### alternative `systemctl reboot`
 
 # environment
 export PAGER=less
